@@ -12,7 +12,7 @@
     "clean": "rm -rf dist"
   },
   "dependencies": {
-    "ethers": "^6.15.0",
+    "ethers": "^6.17.0",
     "node-appwrite": "^19.1.0"
   },
   "devDependencies": {
